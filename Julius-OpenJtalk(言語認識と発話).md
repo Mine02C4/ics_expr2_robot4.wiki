@@ -27,13 +27,13 @@ Voicerec::getInstance();でインスタンスを返す。
   std::string Wait_One_Sentence(int seconds); //引数の秒間待って、その間音声を認識したらすぐに結果の文字列を返す。その間に認識しなかったら""(空文字)を返す
   int Wait_One_Code(int seconds); //引数の秒間待って、音声を認識したら voice_recognition/voicecode.hppにdefineしてある対応するコードを返す
 //voicecode.hppの例
-#define VC_CODE_FORWARD 0
-#define VC_CODE_BACK 1
-#define VC_CODE_RIGHT 2
-#define VC_CODE_LEFT 3
-#define VC_CODE_ROTATE 4
-#define VC_CODE_STOP 5
-#define VC_CODE_FIRE 6
+define VC_CODE_FORWARD 0
+define VC_CODE_BACK 1
+define VC_CODE_RIGHT 2
+define VC_CODE_LEFT 3
+define VC_CODE_ROTATE 4
+define VC_CODE_STOP 5
+define VC_CODE_FIRE 6
   void Register_Callback(FUNCTYPE1 f); // void を返り値・std::stringを引数とする関数を引数にとり、コールバックに登録する。
 //音声認識をするたび、登録した関数に認識結果が引数として渡されて実行される。
   void Finalize();//終了時に呼び出す関数
@@ -47,11 +47,11 @@ void Init(); //起動時に呼び出す。OpenJtalkの設定などをしてい�
   void Finalize();//終了時に呼び出す
   int Speak(std::string); //引数に指定した文字列を普通の感情で喋らせる。　音声ファイルはtext_to_speech/voices以下に格納される
   int Speak(std::string, int feeling);//引数に指定した文字列を指定した感情で喋らせる。指定する感情は text_to_speech.hppにdefineされており
-#define NORMAL_FEEL 0
-#define ANGRY_FEEL 1
-#define HAPPY_FEEL 2
-#define SAD_FEEL 3
-#define BASHFUL_FEEL 4
+define NORMAL_FEEL 0
+define ANGRY_FEEL 1
+define HAPPY_FEEL 2
+define SAD_FEEL 3
+define BASHFUL_FEEL 4
 //上記の感情を指定できる。
 //一度喋った音声はもう一度作り直す必要が無いのですぐに喋ることができる。ただし、初めての文だと２〜３秒ラグが発生する。
 //本番前に想定される発話は実行してvoices内に音声ファイルをためておこう
