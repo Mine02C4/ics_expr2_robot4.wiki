@@ -29,6 +29,6 @@
 ### `RunForward(double scale)`: 指定数値分進む
 この関数では指定した数値分、前進または後進する。
 
-### `TurnRight(double angle)': 指定角度分回転する
+### `TurnRight(double angle)`: 指定角度分回転する
 この関数は指定した角度文回転する。
 ### `TurnLeft(double angle)`: 同上
